@@ -1,5 +1,581 @@
 [
   {
+    "id": 948166,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/11/29 21:18",
+    "fight_length": "4min 26sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Shiet",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "54102",
+        "dmg_taken": "52045",
+        "dmg_absorbed": "3265",
+        "dps": "203",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948165,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/11/29 20:53",
+    "fight_length": "2min 28sec",
+    "tanks": [
+      {
+        "boss_name": "Ragnaros",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Shiet",
+        "class": "1",
+        "avg_item_lvl": "61",
+        "dmg_done": "46757",
+        "dmg_taken": "96484",
+        "dmg_absorbed": "1145",
+        "dps": "315",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948163,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/11/29 20:32",
+    "fight_length": "2min 29sec",
+    "tanks": [
+      {
+        "boss_name": "Majordomo Executus",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Shiet",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "35800",
+        "dmg_taken": "41814",
+        "dmg_absorbed": "0",
+        "dps": "239",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948162,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "The Agency",
+    "realm": "KronosV",
+    "time": "2026/11/29 20:29",
+    "fight_length": "2min 28sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Chubs",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "36862",
+        "dmg_taken": "45972",
+        "dmg_absorbed": "1118",
+        "dps": "249",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948161,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/11/29 20:15",
+    "fight_length": "1min 40sec",
+    "tanks": [
+      {
+        "boss_name": "Golemagg the Incinerator",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Shiet",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "38397",
+        "dmg_taken": "67052",
+        "dmg_absorbed": "0",
+        "dps": "382",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948160,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "The Agency",
+    "realm": "KronosV",
+    "time": "2026/11/29 20:12",
+    "fight_length": "2min 4sec",
+    "tanks": [
+      {
+        "boss_name": "Ragnaros",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Chubs",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "41801",
+        "dmg_taken": "126482",
+        "dmg_absorbed": "1123",
+        "dps": "336",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948159,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/11/29 20:08",
+    "fight_length": "1min 11sec",
+    "tanks": [
+      {
+        "boss_name": "Sulfuron Harbinger",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Crowfeast",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "14036",
+        "dmg_taken": "37797",
+        "dmg_absorbed": "416",
+        "dps": "196",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948154,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/11/29 20:05",
+    "fight_length": "2min 10sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Blackadder",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "19713",
+        "dmg_taken": "20818",
+        "dmg_absorbed": "1156",
+        "dps": "151",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948153,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "The Agency",
+    "realm": "KronosV",
+    "time": "2026/11/29 20:04",
+    "fight_length": "1min 59sec",
+    "tanks": [
+      {
+        "boss_name": "Majordomo Executus",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Chubs",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "31317",
+        "dmg_taken": "38180",
+        "dmg_absorbed": "0",
+        "dps": "263",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948152,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:59",
+    "fight_length": "25sec",
+    "tanks": [
+      {
+        "boss_name": "Shazzrah",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Shiet",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "19163",
+        "dmg_taken": "10126",
+        "dmg_absorbed": "2973",
+        "dps": "761",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948151,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "The Agency",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:59",
+    "fight_length": "1min 14sec",
+    "tanks": [
+      {
+        "boss_name": "Golemagg the Incinerator",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Chubs",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "30258",
+        "dmg_taken": "53259",
+        "dmg_absorbed": "0",
+        "dps": "408",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948150,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "The Agency",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:53",
+    "fight_length": "49sec",
+    "tanks": [
+      {
+        "boss_name": "Sulfuron Harbinger",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Chubs",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "15629",
+        "dmg_taken": "35795",
+        "dmg_absorbed": "0",
+        "dps": "318",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948149,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:50",
+    "fight_length": "1min 16sec",
+    "tanks": [
+      {
+        "boss_name": "Garr",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moomooman",
+        "class": "11",
+        "avg_item_lvl": "61",
+        "dmg_done": "18048",
+        "dmg_taken": "53683",
+        "dmg_absorbed": "0",
+        "dps": "235",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948139,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "The Agency",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:46",
+    "fight_length": "22sec",
+    "tanks": [
+      {
+        "boss_name": "Shazzrah",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Chubs",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "12977",
+        "dmg_taken": "12908",
+        "dmg_absorbed": "0",
+        "dps": "566",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948133,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:46",
+    "fight_length": "1min 23sec",
+    "tanks": [
+      {
+        "boss_name": "Ragnaros",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Blackadder",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "22483",
+        "dmg_taken": "42596",
+        "dmg_absorbed": "0",
+        "dps": "269",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948129,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:44",
+    "fight_length": "1min 13sec",
+    "tanks": [
+      {
+        "boss_name": "Baron Geddon",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Shiet",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "30148",
+        "dmg_taken": "37156",
+        "dmg_absorbed": "2306",
+        "dps": "409",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948128,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "The Agency",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:43",
+    "fight_length": "44sec",
+    "tanks": [
+      {
+        "boss_name": "Baron Geddon",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Krig",
+        "class": "1",
+        "avg_item_lvl": "63",
+        "dmg_done": "12963",
+        "dmg_taken": "22011",
+        "dmg_absorbed": "1133",
+        "dps": "293",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948126,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:40",
+    "fight_length": "1min 6sec",
+    "tanks": [
+      {
+        "boss_name": "Majordomo Executus",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Blackadder",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "10997",
+        "dmg_taken": "39574",
+        "dmg_absorbed": "0",
+        "dps": "166",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948125,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "The Agency",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:37",
+    "fight_length": "1min 8sec",
+    "tanks": [
+      {
+        "boss_name": "Garr",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Milkyway",
+        "class": "1",
+        "avg_item_lvl": "62",
+        "dmg_done": "53857",
+        "dmg_taken": "39889",
+        "dmg_absorbed": "0",
+        "dps": "787",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948124,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:35",
+    "fight_length": "55sec",
+    "tanks": [
+      {
+        "boss_name": "Golemagg the Incinerator",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Blackadder",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "19950",
+        "dmg_taken": "39459",
+        "dmg_absorbed": "0",
+        "dps": "358",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948123,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:33",
+    "fight_length": "49sec",
+    "tanks": [
+      {
+        "boss_name": "Gehennas",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moomooman",
+        "class": "11",
+        "avg_item_lvl": "61",
+        "dmg_done": "15607",
+        "dmg_taken": "9730",
+        "dmg_absorbed": "0",
+        "dps": "314",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948122,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:32",
+    "fight_length": "46sec",
+    "tanks": [
+      {
+        "boss_name": "Sulfuron Harbinger",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Gigachad",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "12376",
+        "dmg_taken": "11574",
+        "dmg_absorbed": "0",
+        "dps": "264",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948121,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "The Agency",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:31",
+    "fight_length": "30sec",
+    "tanks": [
+      {
+        "boss_name": "Gehennas",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Chubs",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "14847",
+        "dmg_taken": "14635",
+        "dmg_absorbed": "0",
+        "dps": "485",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948120,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/11/29 19:31",
+    "fight_length": "2min 3sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Runekeeper",
+        "class": "2",
+        "avg_item_lvl": "61",
+        "dmg_done": "6798",
+        "dmg_taken": "34220",
+        "dmg_absorbed": "0",
+        "dps": "54",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 948119,
     "boss_name": "Magmadar",
     "raid": "Molten Core",
