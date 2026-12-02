@@ -1,5 +1,533 @@
 [
   {
+    "id": 948298,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/02 02:55",
+    "fight_length": "2min 51sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moderation",
+        "class": "1",
+        "avg_item_lvl": "63",
+        "dmg_done": "57741",
+        "dmg_taken": "53304",
+        "dmg_absorbed": "1108",
+        "dps": "337",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948297,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/02 02:34",
+    "fight_length": "2min 26sec",
+    "tanks": [
+      {
+        "boss_name": "Ragnaros",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moderation",
+        "class": "1",
+        "avg_item_lvl": "64",
+        "dmg_done": "58444",
+        "dmg_taken": "77285",
+        "dmg_absorbed": "0",
+        "dps": "399",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948296,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/02 02:25",
+    "fight_length": "1min 58sec",
+    "tanks": [
+      {
+        "boss_name": "Majordomo Executus",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moderation",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "41879",
+        "dmg_taken": "45884",
+        "dmg_absorbed": "2156",
+        "dps": "354",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948295,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/02 02:18",
+    "fight_length": "1min 31sec",
+    "tanks": [
+      {
+        "boss_name": "Golemagg the Incinerator",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moderation",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "31140",
+        "dmg_taken": "66941",
+        "dmg_absorbed": "84",
+        "dps": "339",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948294,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/02 02:13",
+    "fight_length": "1min 0sec",
+    "tanks": [
+      {
+        "boss_name": "Sulfuron Harbinger",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moderation",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "23270",
+        "dmg_taken": "40188",
+        "dmg_absorbed": "1011",
+        "dps": "384",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948293,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/02 02:05",
+    "fight_length": "25sec",
+    "tanks": [
+      {
+        "boss_name": "Shazzrah",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moderation",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "19947",
+        "dmg_taken": "10084",
+        "dmg_absorbed": "0",
+        "dps": "778",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948292,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/02 02:01",
+    "fight_length": "57sec",
+    "tanks": [
+      {
+        "boss_name": "Baron Geddon",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moderation",
+        "class": "1",
+        "avg_item_lvl": "64",
+        "dmg_done": "18135",
+        "dmg_taken": "16838",
+        "dmg_absorbed": "0",
+        "dps": "314",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948291,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/02 01:54",
+    "fight_length": "55sec",
+    "tanks": [
+      {
+        "boss_name": "Garr",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Gotnomilk",
+        "class": "11",
+        "avg_item_lvl": "58",
+        "dmg_done": "15282",
+        "dmg_taken": "34153",
+        "dmg_absorbed": "1012",
+        "dps": "274",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948290,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/02 01:47",
+    "fight_length": "50sec",
+    "tanks": [
+      {
+        "boss_name": "Gehennas",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moderation",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "29187",
+        "dmg_taken": "19337",
+        "dmg_absorbed": "0",
+        "dps": "578",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948289,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/02 01:42",
+    "fight_length": "1min 4sec",
+    "tanks": [
+      {
+        "boss_name": "Magmadar",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moderation",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "40869",
+        "dmg_taken": "32251",
+        "dmg_absorbed": "1008",
+        "dps": "628",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948288,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/02 01:38",
+    "fight_length": "43sec",
+    "tanks": [
+      {
+        "boss_name": "Lucifron",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moderation",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "25672",
+        "dmg_taken": "20826",
+        "dmg_absorbed": "0",
+        "dps": "590",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948278,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/01 18:57",
+    "fight_length": "2min 26sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "37053",
+        "dmg_taken": "37438",
+        "dmg_absorbed": "0",
+        "dps": "252",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948277,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/01 18:43",
+    "fight_length": "1min 33sec",
+    "tanks": [
+      {
+        "boss_name": "Ragnaros",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "62",
+        "dmg_done": "32435",
+        "dmg_taken": "50908",
+        "dmg_absorbed": "0",
+        "dps": "345",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948276,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/01 18:37",
+    "fight_length": "1min 11sec",
+    "tanks": [
+      {
+        "boss_name": "Majordomo Executus",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "32245",
+        "dmg_taken": "24167",
+        "dmg_absorbed": "0",
+        "dps": "448",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948274,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/01 18:34",
+    "fight_length": "1min 20sec",
+    "tanks": [
+      {
+        "boss_name": "Golemagg the Incinerator",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "40828",
+        "dmg_taken": "59208",
+        "dmg_absorbed": "0",
+        "dps": "507",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948273,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/01 18:29",
+    "fight_length": "46sec",
+    "tanks": [
+      {
+        "boss_name": "Sulfuron Harbinger",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Warfed",
+        "class": "11",
+        "avg_item_lvl": "61",
+        "dmg_done": "11056",
+        "dmg_taken": "21398",
+        "dmg_absorbed": "0",
+        "dps": "236",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948271,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/01 18:23",
+    "fight_length": "27sec",
+    "tanks": [
+      {
+        "boss_name": "Shazzrah",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "16372",
+        "dmg_taken": "14963",
+        "dmg_absorbed": "0",
+        "dps": "603",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948270,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/01 18:19",
+    "fight_length": "59sec",
+    "tanks": [
+      {
+        "boss_name": "Baron Geddon",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "20425",
+        "dmg_taken": "25176",
+        "dmg_absorbed": "0",
+        "dps": "345",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948269,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/01 18:14",
+    "fight_length": "40sec",
+    "tanks": [
+      {
+        "boss_name": "Garr",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "29807",
+        "dmg_taken": "37287",
+        "dmg_absorbed": "0",
+        "dps": "744",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948267,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/01 18:10",
+    "fight_length": "41sec",
+    "tanks": [
+      {
+        "boss_name": "Gehennas",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "14850",
+        "dmg_taken": "13369",
+        "dmg_absorbed": "0",
+        "dps": "359",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948266,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/01 18:06",
+    "fight_length": "51sec",
+    "tanks": [
+      {
+        "boss_name": "Magmadar",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "28770",
+        "dmg_taken": "27858",
+        "dmg_absorbed": "0",
+        "dps": "563",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948265,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/01 18:03",
+    "fight_length": "34sec",
+    "tanks": [
+      {
+        "boss_name": "Lucifron",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "12891",
+        "dmg_taken": "14184",
+        "dmg_absorbed": "0",
+        "dps": "370",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 948221,
     "boss_name": "Onyxia",
     "raid": "Onyxia's Lair",
