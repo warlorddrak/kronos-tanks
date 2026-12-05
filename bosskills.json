@@ -1,5 +1,77 @@
 [
   {
+    "id": 948444,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/05 17:25",
+    "fight_length": "44sec",
+    "tanks": [
+      {
+        "boss_name": "Gehennas",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Furunculus",
+        "class": "11",
+        "avg_item_lvl": "59",
+        "dmg_done": "20921",
+        "dmg_taken": "15367",
+        "dmg_absorbed": "0",
+        "dps": "467",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948443,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/05 17:17",
+    "fight_length": "1min 22sec",
+    "tanks": [
+      {
+        "boss_name": "Magmadar",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Wildchief",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "27604",
+        "dmg_taken": "58885",
+        "dmg_absorbed": "999",
+        "dps": "334",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948442,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/05 17:08",
+    "fight_length": "48sec",
+    "tanks": [
+      {
+        "boss_name": "Lucifron",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Furunculus",
+        "class": "11",
+        "avg_item_lvl": "59",
+        "dmg_done": "20034",
+        "dmg_taken": "23273",
+        "dmg_absorbed": "0",
+        "dps": "409",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 948423,
     "boss_name": "Onyxia",
     "raid": "Onyxia's Lair",
