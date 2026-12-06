@@ -1,5 +1,63 @@
 [
   {
+    "id": 948538,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "House Amber",
+    "realm": "KronosV",
+    "time": "2026/12/06 00:25",
+    "fight_length": "3min 27sec",
+    "tanks": [
+      {
+        "boss_name": "Broodlord Lashlayer",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Valhon",
+        "class": "1",
+        "avg_item_lvl": "62",
+        "dmg_done": "40487",
+        "dmg_taken": "82889",
+        "dmg_absorbed": "5800",
+        "dps": "195",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 948537,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "House Amber",
+    "realm": "KronosV",
+    "time": "2026/12/05 23:48",
+    "fight_length": "1min 44sec",
+    "tanks": []
+  },
+  {
+    "id": 948536,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/05 23:47",
+    "fight_length": "2min 7sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "43711",
+        "dmg_taken": "32206",
+        "dmg_absorbed": "1982",
+        "dps": "341",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 948535,
     "boss_name": "Ragnaros",
     "raid": "Molten Core",
