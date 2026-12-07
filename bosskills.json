@@ -1,5 +1,29 @@
 [
   {
+    "id": 948619,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/12/06 22:15",
+    "fight_length": "2min 57sec",
+    "tanks": [
+      {
+        "boss_name": "Broodlord Lashlayer",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moomooman",
+        "class": "11",
+        "avg_item_lvl": "59",
+        "dmg_done": "36415",
+        "dmg_taken": "57613",
+        "dmg_absorbed": "4061",
+        "dps": "204",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 948618,
     "boss_name": "Ragnaros",
     "raid": "Molten Core",
