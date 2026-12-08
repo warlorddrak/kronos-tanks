@@ -1,5 +1,29 @@
 [
   {
+    "id": 948678,
+    "boss_name": "Nefarian",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/08 03:58",
+    "fight_length": "3min 55sec",
+    "tanks": [
+      {
+        "boss_name": "Nefarian",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "65658",
+        "dmg_taken": "153348",
+        "dmg_absorbed": "7260",
+        "dps": "278",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 948677,
     "boss_name": "Flamegor",
     "raid": "Blackwing Lair",
