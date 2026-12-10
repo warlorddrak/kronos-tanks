@@ -1,5 +1,195 @@
 [
   {
+    "id": 948775,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 04:22",
+    "fight_length": "1min 24sec",
+    "tanks": []
+  },
+  {
+    "id": 948774,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 04:15",
+    "fight_length": "1min 10sec",
+    "tanks": []
+  },
+  {
+    "id": 948773,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 04:12",
+    "fight_length": "1min 8sec",
+    "tanks": []
+  },
+  {
+    "id": 948772,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 04:08",
+    "fight_length": "50sec",
+    "tanks": []
+  },
+  {
+    "id": 948771,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 04:02",
+    "fight_length": "18sec",
+    "tanks": []
+  },
+  {
+    "id": 948770,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 03:58",
+    "fight_length": "51sec",
+    "tanks": []
+  },
+  {
+    "id": 948768,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 03:53",
+    "fight_length": "51sec",
+    "tanks": []
+  },
+  {
+    "id": 948767,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 03:47",
+    "fight_length": "27sec",
+    "tanks": []
+  },
+  {
+    "id": 948766,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 03:43",
+    "fight_length": "55sec",
+    "tanks": []
+  },
+  {
+    "id": 948763,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 03:39",
+    "fight_length": "26sec",
+    "tanks": []
+  },
+  {
+    "id": 948762,
+    "boss_name": "Nefarian",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 03:23",
+    "fight_length": "4min 14sec",
+    "tanks": []
+  },
+  {
+    "id": 948761,
+    "boss_name": "Chromaggus",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 03:05",
+    "fight_length": "4min 22sec",
+    "tanks": []
+  },
+  {
+    "id": 948760,
+    "boss_name": "Flamegor",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 02:54",
+    "fight_length": "1min 24sec",
+    "tanks": []
+  },
+  {
+    "id": 948759,
+    "boss_name": "Ebonroc",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 02:51",
+    "fight_length": "1min 45sec",
+    "tanks": []
+  },
+  {
+    "id": 948758,
+    "boss_name": "Firemaw",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 02:35",
+    "fight_length": "3min 31sec",
+    "tanks": []
+  },
+  {
+    "id": 948757,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 02:23",
+    "fight_length": "2min 32sec",
+    "tanks": []
+  },
+  {
+    "id": 948756,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 02:02",
+    "fight_length": "41sec",
+    "tanks": []
+  },
+  {
+    "id": 948755,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/10 01:56",
+    "fight_length": "39sec",
+    "tanks": []
+  },
+  {
+    "id": 948744,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/09 17:51",
+    "fight_length": "7min 0sec",
+    "tanks": []
+  },
+  {
     "id": 948739,
     "boss_name": "Onyxia",
     "raid": "Onyxia's Lair",
