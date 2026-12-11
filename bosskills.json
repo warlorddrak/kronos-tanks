@@ -1,5 +1,65 @@
 [
   {
+    "id": 948788,
+    "boss_name": "Flamegor",
+    "raid": "Blackwing Lair",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/11 03:56",
+    "fight_length": "2min 13sec",
+    "tanks": []
+  },
+  {
+    "id": 948786,
+    "boss_name": "Ebonroc",
+    "raid": "Blackwing Lair",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/11 03:52",
+    "fight_length": "2min 19sec",
+    "tanks": []
+  },
+  {
+    "id": 948784,
+    "boss_name": "Firemaw",
+    "raid": "Blackwing Lair",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/11 03:24",
+    "fight_length": "4min 5sec",
+    "tanks": []
+  },
+  {
+    "id": 948783,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/11 02:42",
+    "fight_length": "2min 48sec",
+    "tanks": []
+  },
+  {
+    "id": 948782,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/11 02:15",
+    "fight_length": "1min 12sec",
+    "tanks": []
+  },
+  {
+    "id": 948781,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/11 02:01",
+    "fight_length": "51sec",
+    "tanks": []
+  },
+  {
     "id": 948775,
     "boss_name": "Ragnaros",
     "raid": "Molten Core",
