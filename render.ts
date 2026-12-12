@@ -284,6 +284,11 @@ export function generateHtml(
         };
     });
 
+    // Cap the recent bosskills feed to the latest 50 kills while keeping all kills for leaderboards
+    const recentKills = [...processedKills]
+        .sort((a, b) => b.id - a.id)
+        .slice(0, 50);
+
     // 2. Compute Top 10 Tanks per Boss (Leaderboard) across all recorded fights
     const bossMap = new Map<string, Array<{
         name: string;
@@ -1076,7 +1081,7 @@ export function generateHtml(
 
     <!-- VIEW 1: Per Bosskill Feed -->
     <div id="view-kills">
-        ${processedKills.map((kill) => `
+        ${recentKills.map((kill) => `
         <div class="bosskill-card" data-realm="${escapeHtml(kill.realm)}" data-boss="${escapeHtml(kill.boss_name)}">
             <div class="card-header">
                 <div class="boss-name">
