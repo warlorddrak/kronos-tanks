@@ -1,5 +1,315 @@
 [
   {
+    "id": 948860,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/12 02:14",
+    "fight_length": "4min 58sec",
+    "tanks": []
+  },
+  {
+    "id": 948859,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "House Amber",
+    "realm": "KronosV",
+    "time": "2026/12/11 22:37",
+    "fight_length": "3min 36sec",
+    "tanks": []
+  },
+  {
+    "id": 948858,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "House Amber",
+    "realm": "KronosV",
+    "time": "2026/12/11 22:13",
+    "fight_length": "2min 37sec",
+    "tanks": []
+  },
+  {
+    "id": 948857,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "House Amber",
+    "realm": "KronosV",
+    "time": "2026/12/11 22:02",
+    "fight_length": "2min 33sec",
+    "tanks": []
+  },
+  {
+    "id": 948856,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:57",
+    "fight_length": "2min 53sec",
+    "tanks": []
+  },
+  {
+    "id": 948855,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:38",
+    "fight_length": "1min 4sec",
+    "tanks": []
+  },
+  {
+    "id": 948854,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "House Amber",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:35",
+    "fight_length": "2min 0sec",
+    "tanks": []
+  },
+  {
+    "id": 948853,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:32",
+    "fight_length": "1min 2sec",
+    "tanks": []
+  },
+  {
+    "id": 948852,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:29",
+    "fight_length": "42sec",
+    "tanks": []
+  },
+  {
+    "id": 948851,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "House Amber",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:28",
+    "fight_length": "1min 32sec",
+    "tanks": []
+  },
+  {
+    "id": 948850,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:25",
+    "fight_length": "38sec",
+    "tanks": []
+  },
+  {
+    "id": 948849,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:19",
+    "fight_length": "16sec",
+    "tanks": []
+  },
+  {
+    "id": 948848,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:16",
+    "fight_length": "33sec",
+    "tanks": []
+  },
+  {
+    "id": 948847,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "House Amber",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:16",
+    "fight_length": "34sec",
+    "tanks": []
+  },
+  {
+    "id": 948844,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:12",
+    "fight_length": "37sec",
+    "tanks": []
+  },
+  {
+    "id": 948843,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "House Amber",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:10",
+    "fight_length": "1min 26sec",
+    "tanks": []
+  },
+  {
+    "id": 948842,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:07",
+    "fight_length": "22sec",
+    "tanks": []
+  },
+  {
+    "id": 948841,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:03",
+    "fight_length": "41sec",
+    "tanks": []
+  },
+  {
+    "id": 948840,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:00",
+    "fight_length": "27sec",
+    "tanks": []
+  },
+  {
+    "id": 948839,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "House Amber",
+    "realm": "KronosV",
+    "time": "2026/12/11 21:00",
+    "fight_length": "1min 22sec",
+    "tanks": []
+  },
+  {
+    "id": 948834,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "",
+    "realm": "KronosV",
+    "time": "2026/12/11 20:38",
+    "fight_length": "49sec",
+    "tanks": []
+  },
+  {
+    "id": 948831,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "",
+    "realm": "KronosV",
+    "time": "2026/12/11 20:27",
+    "fight_length": "1min 36sec",
+    "tanks": []
+  },
+  {
+    "id": 948830,
+    "boss_name": "Nefarian",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 20:25",
+    "fight_length": "3min 5sec",
+    "tanks": []
+  },
+  {
+    "id": 948828,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "",
+    "realm": "KronosV",
+    "time": "2026/12/11 20:22",
+    "fight_length": "59sec",
+    "tanks": []
+  },
+  {
+    "id": 948825,
+    "boss_name": "Chromaggus",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 20:14",
+    "fight_length": "3min 28sec",
+    "tanks": []
+  },
+  {
+    "id": 948819,
+    "boss_name": "Flamegor",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 20:05",
+    "fight_length": "1min 10sec",
+    "tanks": []
+  },
+  {
+    "id": 948817,
+    "boss_name": "Ebonroc",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 20:03",
+    "fight_length": "1min 20sec",
+    "tanks": []
+  },
+  {
+    "id": 948814,
+    "boss_name": "Firemaw",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 19:45",
+    "fight_length": "2min 35sec",
+    "tanks": []
+  },
+  {
+    "id": 948811,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 19:38",
+    "fight_length": "1min 6sec",
+    "tanks": []
+  },
+  {
+    "id": 948810,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 19:24",
+    "fight_length": "40sec",
+    "tanks": []
+  },
+  {
+    "id": 948807,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/11 19:22",
+    "fight_length": "29sec",
+    "tanks": []
+  },
+  {
     "id": 948788,
     "boss_name": "Flamegor",
     "raid": "Blackwing Lair",
