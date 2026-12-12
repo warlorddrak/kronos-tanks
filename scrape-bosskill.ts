@@ -464,10 +464,10 @@ export async function getTanks(
     let colName = 0;
     let colClass = 2;
     let colDps = 3;
-    let colDmgDone = 4;
-    let colDmgTaken = 5;
-    let colDmgAbsorb = 6;
-    let colIlvl = 13;
+    let colDmgDone = 5;
+    let colDmgTaken = 6;
+    let colDmgAbsorb = 7;
+    let colIlvl = 16;
 
     const theadMatch = tableHtml.match(/<thead[^>]*>([\s\S]*?)<\/thead>/i);
     if (theadMatch) {
@@ -499,7 +499,9 @@ export async function getTanks(
 
     const cleanNumberStr = (val: string | undefined): string => {
         if (!val) return "0";
-        const cleaned = stripTags(val).replace(/,/g, "").trim();
+        const fullMatch = val.match(/<span[^>]*class="[^"]*\bbk-ks-full\b[^"]*"[^>]*>([\s\S]*?)<\/span>/i);
+        const source = fullMatch ? fullMatch[1] : val;
+        const cleaned = stripTags(source).replace(/,/g, "").trim();
         return cleaned || "0";
     };
 
