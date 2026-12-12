@@ -1,5 +1,45 @@
 [
   {
+    "id": 948868,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/12 19:10",
+    "fight_length": "36sec",
+    "tanks": []
+  },
+  {
+    "id": 948866,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/12 17:41",
+    "fight_length": "1min 51sec",
+    "tanks": []
+  },
+  {
+    "id": 948863,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/12 17:17",
+    "fight_length": "55sec",
+    "tanks": []
+  },
+  {
+    "id": 948861,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/12 17:02",
+    "fight_length": "3min 33sec",
+    "tanks": []
+  },
+  {
     "id": 948860,
     "boss_name": "Onyxia",
     "raid": "Onyxia's Lair",
