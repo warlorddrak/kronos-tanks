@@ -1,5 +1,481 @@
 [
   {
+    "id": 949096,
+    "boss_name": "Nefarian",
+    "raid": "Blackwing Lair",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/16 03:45",
+    "fight_length": "6min 0sec",
+    "tanks": [
+      {
+        "boss_name": "Nefarian",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Il",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "114688",
+        "dmg_taken": "139159",
+        "dmg_absorbed": "3033",
+        "dps": "318",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949095,
+    "boss_name": "Chromaggus",
+    "raid": "Blackwing Lair",
+    "guild": "Vibe",
+    "realm": "KronosV",
+    "time": "2026/12/16 02:53",
+    "fight_length": "6min 52sec",
+    "tanks": [
+      {
+        "boss_name": "Chromaggus",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moderation",
+        "class": "1",
+        "avg_item_lvl": "64",
+        "dmg_done": "80346",
+        "dmg_taken": "278253",
+        "dmg_absorbed": "34",
+        "dps": "194",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949086,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 20:40",
+    "fight_length": "2min 26sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "33564",
+        "dmg_taken": "38410",
+        "dmg_absorbed": "0",
+        "dps": "229",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949085,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 20:26",
+    "fight_length": "1min 13sec",
+    "tanks": [
+      {
+        "boss_name": "Ragnaros",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "63",
+        "dmg_done": "24938",
+        "dmg_taken": "61984",
+        "dmg_absorbed": "0",
+        "dps": "340",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949084,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 20:21",
+    "fight_length": "58sec",
+    "tanks": [
+      {
+        "boss_name": "Majordomo Executus",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "28216",
+        "dmg_taken": "34505",
+        "dmg_absorbed": "1147",
+        "dps": "480",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949083,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 20:18",
+    "fight_length": "44sec",
+    "tanks": [
+      {
+        "boss_name": "Golemagg the Incinerator",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "26029",
+        "dmg_taken": "28682",
+        "dmg_absorbed": "0",
+        "dps": "580",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949082,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 20:15",
+    "fight_length": "39sec",
+    "tanks": [
+      {
+        "boss_name": "Sulfuron Harbinger",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Huml",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "16342",
+        "dmg_taken": "17541",
+        "dmg_absorbed": "172",
+        "dps": "415",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949081,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 20:11",
+    "fight_length": "20sec",
+    "tanks": [
+      {
+        "boss_name": "Shazzrah",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "9746",
+        "dmg_taken": "8690",
+        "dmg_absorbed": "0",
+        "dps": "470",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949080,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 20:09",
+    "fight_length": "40sec",
+    "tanks": [
+      {
+        "boss_name": "Baron Geddon",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "11982",
+        "dmg_taken": "19111",
+        "dmg_absorbed": "0",
+        "dps": "298",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949079,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 20:05",
+    "fight_length": "33sec",
+    "tanks": [
+      {
+        "boss_name": "Garr",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "23780",
+        "dmg_taken": "39827",
+        "dmg_absorbed": "731",
+        "dps": "713",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949078,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 20:02",
+    "fight_length": "28sec",
+    "tanks": [
+      {
+        "boss_name": "Gehennas",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Huml",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "14202",
+        "dmg_taken": "10532",
+        "dmg_absorbed": "0",
+        "dps": "502",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949077,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 19:57",
+    "fight_length": "43sec",
+    "tanks": [
+      {
+        "boss_name": "Magmadar",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "23620",
+        "dmg_taken": "23026",
+        "dmg_absorbed": "0",
+        "dps": "548",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949076,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 19:55",
+    "fight_length": "25sec",
+    "tanks": [
+      {
+        "boss_name": "Lucifron",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Huml",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "11493",
+        "dmg_taken": "8672",
+        "dmg_absorbed": "0",
+        "dps": "446",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949073,
+    "boss_name": "Nefarian",
+    "raid": "Blackwing Lair",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 19:39",
+    "fight_length": "4min 25sec",
+    "tanks": [
+      {
+        "boss_name": "Nefarian",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "81445",
+        "dmg_taken": "257022",
+        "dmg_absorbed": "9602",
+        "dps": "306",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949071,
+    "boss_name": "Chromaggus",
+    "raid": "Blackwing Lair",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 19:21",
+    "fight_length": "3min 46sec",
+    "tanks": []
+  },
+  {
+    "id": 949067,
+    "boss_name": "Flamegor",
+    "raid": "Blackwing Lair",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 19:05",
+    "fight_length": "1min 12sec",
+    "tanks": []
+  },
+  {
+    "id": 949065,
+    "boss_name": "Ebonroc",
+    "raid": "Blackwing Lair",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 18:56",
+    "fight_length": "1min 35sec",
+    "tanks": [
+      {
+        "boss_name": "Ebonroc",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "30291",
+        "dmg_taken": "39859",
+        "dmg_absorbed": "1149",
+        "dps": "316",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949061,
+    "boss_name": "Firemaw",
+    "raid": "Blackwing Lair",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 18:35",
+    "fight_length": "2min 42sec",
+    "tanks": [
+      {
+        "boss_name": "Firemaw",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "64",
+        "dmg_done": "29205",
+        "dmg_taken": "77551",
+        "dmg_absorbed": "6894",
+        "dps": "179",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949059,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 18:28",
+    "fight_length": "1min 58sec",
+    "tanks": [
+      {
+        "boss_name": "Broodlord Lashlayer",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "21770",
+        "dmg_taken": "46506",
+        "dmg_absorbed": "2294",
+        "dps": "183",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949057,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 18:12",
+    "fight_length": "54sec",
+    "tanks": [
+      {
+        "boss_name": "Vaelastrasz the Corrupt",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "20875",
+        "dmg_taken": "74943",
+        "dmg_absorbed": "3448",
+        "dps": "383",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949054,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "No Shoes",
+    "realm": "KronosV",
+    "time": "2026/12/15 18:03",
+    "fight_length": "35sec",
+    "tanks": [
+      {
+        "boss_name": "Razorgore the Untamed",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Esailuw",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "37607",
+        "dmg_taken": "46605",
+        "dmg_absorbed": "1148",
+        "dps": "1066",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 949011,
     "boss_name": "Onyxia",
     "raid": "Onyxia's Lair",
