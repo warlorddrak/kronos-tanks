@@ -1,5 +1,53 @@
 [
   {
+    "id": 949147,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/12/17 20:07",
+    "fight_length": "2min 17sec",
+    "tanks": [
+      {
+        "boss_name": "Magmadar",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Shiet",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "49343",
+        "dmg_taken": "68982",
+        "dmg_absorbed": "1154",
+        "dps": "359",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949146,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/12/17 20:00",
+    "fight_length": "1min 29sec",
+    "tanks": [
+      {
+        "boss_name": "Lucifron",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Rizzurrect",
+        "class": "11",
+        "avg_item_lvl": "57",
+        "dmg_done": "17496",
+        "dmg_taken": "29341",
+        "dmg_absorbed": "0",
+        "dps": "195",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 949133,
     "boss_name": "Onyxia",
     "raid": "Onyxia's Lair",
