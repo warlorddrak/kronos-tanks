@@ -1,5 +1,269 @@
 [
   {
+    "id": 949222,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/18 20:39",
+    "fight_length": "33sec",
+    "tanks": [
+      {
+        "boss_name": "Magmadar",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Speedbump",
+        "class": "1",
+        "avg_item_lvl": "61",
+        "dmg_done": "23938",
+        "dmg_taken": "20543",
+        "dmg_absorbed": "1137",
+        "dps": "716",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949219,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/18 20:37",
+    "fight_length": "23sec",
+    "tanks": [
+      {
+        "boss_name": "Lucifron",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Speedbump",
+        "class": "1",
+        "avg_item_lvl": "61",
+        "dmg_done": "6838",
+        "dmg_taken": "12206",
+        "dmg_absorbed": "0",
+        "dps": "296",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949210,
+    "boss_name": "Nefarian",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/18 20:18",
+    "fight_length": "3min 58sec",
+    "tanks": [
+      {
+        "boss_name": "Nefarian",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Feo",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "52638",
+        "dmg_taken": "156940",
+        "dmg_absorbed": "935",
+        "dps": "221",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949206,
+    "boss_name": "Chromaggus",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/18 20:07",
+    "fight_length": "2min 56sec",
+    "tanks": [
+      {
+        "boss_name": "Chromaggus",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Feo",
+        "class": "1",
+        "avg_item_lvl": "70",
+        "dmg_done": "45022",
+        "dmg_taken": "113211",
+        "dmg_absorbed": "0",
+        "dps": "255",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949202,
+    "boss_name": "Flamegor",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/18 20:00",
+    "fight_length": "57sec",
+    "tanks": [
+      {
+        "boss_name": "Flamegor",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Feo",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "22519",
+        "dmg_taken": "55140",
+        "dmg_absorbed": "0",
+        "dps": "391",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949201,
+    "boss_name": "Ebonroc",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/18 19:58",
+    "fight_length": "1min 15sec",
+    "tanks": [
+      {
+        "boss_name": "Ebonroc",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Feo",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "21582",
+        "dmg_taken": "28344",
+        "dmg_absorbed": "2274",
+        "dps": "286",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949197,
+    "boss_name": "Firemaw",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/18 19:38",
+    "fight_length": "2min 9sec",
+    "tanks": [
+      {
+        "boss_name": "Firemaw",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Feo",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "27172",
+        "dmg_taken": "93028",
+        "dmg_absorbed": "1137",
+        "dps": "210",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949194,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/18 19:29",
+    "fight_length": "1min 5sec",
+    "tanks": [
+      {
+        "boss_name": "Broodlord Lashlayer",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opierogi",
+        "class": "11",
+        "avg_item_lvl": "60",
+        "dmg_done": "13141",
+        "dmg_taken": "25558",
+        "dmg_absorbed": "0",
+        "dps": "200",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949190,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/12/18 19:19",
+    "fight_length": "7min 44sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Shiet",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "113481",
+        "dmg_taken": "88285",
+        "dmg_absorbed": "2965",
+        "dps": "244",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949188,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/18 19:16",
+    "fight_length": "34sec",
+    "tanks": [
+      {
+        "boss_name": "Vaelastrasz the Corrupt",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Feo",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "28418",
+        "dmg_taken": "45819",
+        "dmg_absorbed": "0",
+        "dps": "835",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949187,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/18 19:14",
+    "fight_length": "37sec",
+    "tanks": [
+      {
+        "boss_name": "Razorgore the Untamed",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Feo",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "39407",
+        "dmg_taken": "50250",
+        "dmg_absorbed": "0",
+        "dps": "1051",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 949171,
     "boss_name": "Chromaggus",
     "raid": "Blackwing Lair",
