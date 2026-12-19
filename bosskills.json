@@ -1,5 +1,149 @@
 [
   {
+    "id": 949296,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 23:09",
+    "fight_length": "1min 6sec",
+    "tanks": [
+      {
+        "boss_name": "Ragnaros",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "30805",
+        "dmg_taken": "33394",
+        "dmg_absorbed": "0",
+        "dps": "462",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949295,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 23:02",
+    "fight_length": "1min 1sec",
+    "tanks": [
+      {
+        "boss_name": "Majordomo Executus",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Toncho",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "25318",
+        "dmg_taken": "36890",
+        "dmg_absorbed": "0",
+        "dps": "410",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949294,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 22:58",
+    "fight_length": "47sec",
+    "tanks": [
+      {
+        "boss_name": "Golemagg the Incinerator",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "70",
+        "dmg_done": "24257",
+        "dmg_taken": "35629",
+        "dmg_absorbed": "0",
+        "dps": "508",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949293,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 22:55",
+    "fight_length": "32sec",
+    "tanks": [
+      {
+        "boss_name": "Sulfuron Harbinger",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "18653",
+        "dmg_taken": "25013",
+        "dmg_absorbed": "192",
+        "dps": "581",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949292,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 22:49",
+    "fight_length": "16sec",
+    "tanks": [
+      {
+        "boss_name": "Shazzrah",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Brickerz",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "20515",
+        "dmg_taken": "6170",
+        "dmg_absorbed": "0",
+        "dps": "1269",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949291,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 22:45",
+    "fight_length": "48sec",
+    "tanks": [
+      {
+        "boss_name": "Garr",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Toncho",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "17302",
+        "dmg_taken": "27528",
+        "dmg_absorbed": "710",
+        "dps": "358",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 949290,
     "boss_name": "Baron Geddon",
     "raid": "Molten Core",
