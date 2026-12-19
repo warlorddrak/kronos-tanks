@@ -1,5 +1,101 @@
 [
   {
+    "id": 949290,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 22:41",
+    "fight_length": "26sec",
+    "tanks": [
+      {
+        "boss_name": "Baron Geddon",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "18850",
+        "dmg_taken": "12233",
+        "dmg_absorbed": "1154",
+        "dps": "712",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949289,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 22:35",
+    "fight_length": "19sec",
+    "tanks": [
+      {
+        "boss_name": "Gehennas",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "13914",
+        "dmg_taken": "8432",
+        "dmg_absorbed": "0",
+        "dps": "709",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949288,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 22:31",
+    "fight_length": "37sec",
+    "tanks": [
+      {
+        "boss_name": "Magmadar",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "70",
+        "dmg_done": "28575",
+        "dmg_taken": "14768",
+        "dmg_absorbed": "2308",
+        "dps": "766",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949287,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 22:27",
+    "fight_length": "22sec",
+    "tanks": [
+      {
+        "boss_name": "Lucifron",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Brickerz",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "53918",
+        "dmg_taken": "9376",
+        "dmg_absorbed": "0",
+        "dps": "2384",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 949283,
     "boss_name": "Nefarian",
     "raid": "Blackwing Lair",
