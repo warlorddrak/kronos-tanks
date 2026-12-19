@@ -1,5 +1,111 @@
 [
   {
+    "id": 949275,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 19:36",
+    "fight_length": "47sec",
+    "tanks": [
+      {
+        "boss_name": "Vaelastrasz the Corrupt",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "27279",
+        "dmg_taken": "59648",
+        "dmg_absorbed": "1153",
+        "dps": "574",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949274,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 19:11",
+    "fight_length": "43sec",
+    "tanks": [
+      {
+        "boss_name": "Razorgore the Untamed",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Iradora",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "119983",
+        "dmg_taken": "43746",
+        "dmg_absorbed": "0",
+        "dps": "2772",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949273,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/19 19:01",
+    "fight_length": "2min 58sec",
+    "tanks": [
+      {
+        "boss_name": "Broodlord Lashlayer",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Furunculus",
+        "class": "11",
+        "avg_item_lvl": "60",
+        "dmg_done": "51664",
+        "dmg_taken": "107736",
+        "dmg_absorbed": "2490",
+        "dps": "289",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949268,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/19 17:42",
+    "fight_length": "1min 34sec",
+    "tanks": []
+  },
+  {
+    "id": 949267,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/19 17:21",
+    "fight_length": "1min 21sec",
+    "tanks": [
+      {
+        "boss_name": "Razorgore the Untamed",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Wildchief",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "79778",
+        "dmg_taken": "129983",
+        "dmg_absorbed": "0",
+        "dps": "979",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 949261,
     "boss_name": "Onyxia",
     "raid": "Onyxia's Lair",
