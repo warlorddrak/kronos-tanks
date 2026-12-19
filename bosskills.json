@@ -1,5 +1,135 @@
 [
   {
+    "id": 949283,
+    "boss_name": "Nefarian",
+    "raid": "Blackwing Lair",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 21:54",
+    "fight_length": "4min 4sec",
+    "tanks": [
+      {
+        "boss_name": "Nefarian",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "65645",
+        "dmg_taken": "110241",
+        "dmg_absorbed": "5496",
+        "dps": "268",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949280,
+    "boss_name": "Chromaggus",
+    "raid": "Blackwing Lair",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 20:41",
+    "fight_length": "3min 45sec",
+    "tanks": []
+  },
+  {
+    "id": 949279,
+    "boss_name": "Flamegor",
+    "raid": "Blackwing Lair",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 20:29",
+    "fight_length": "1min 19sec",
+    "tanks": [
+      {
+        "boss_name": "Flamegor",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "27531",
+        "dmg_taken": "36283",
+        "dmg_absorbed": "65",
+        "dps": "344",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949278,
+    "boss_name": "Ebonroc",
+    "raid": "Blackwing Lair",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 20:27",
+    "fight_length": "1min 15sec",
+    "tanks": [
+      {
+        "boss_name": "Ebonroc",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "24649",
+        "dmg_taken": "36888",
+        "dmg_absorbed": "1149",
+        "dps": "326",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949277,
+    "boss_name": "Firemaw",
+    "raid": "Blackwing Lair",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 20:05",
+    "fight_length": "2min 25sec",
+    "tanks": [
+      {
+        "boss_name": "Firemaw",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "64",
+        "dmg_done": "36069",
+        "dmg_taken": "78443",
+        "dmg_absorbed": "3440",
+        "dps": "247",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949276,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 19:54",
+    "fight_length": "1min 28sec",
+    "tanks": [
+      {
+        "boss_name": "Broodlord Lashlayer",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "70",
+        "dmg_done": "28699",
+        "dmg_taken": "30555",
+        "dmg_absorbed": "0",
+        "dps": "323",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 949275,
     "boss_name": "Vaelastrasz the Corrupt",
     "raid": "Blackwing Lair",
