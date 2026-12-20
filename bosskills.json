@@ -1,5 +1,101 @@
 [
   {
+    "id": 949314,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/20 17:52",
+    "fight_length": "1min 25sec",
+    "tanks": [
+      {
+        "boss_name": "Garr",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Rvota",
+        "class": "1",
+        "avg_item_lvl": "63",
+        "dmg_done": "26542",
+        "dmg_taken": "46348",
+        "dmg_absorbed": "0",
+        "dps": "310",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949313,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/20 17:39",
+    "fight_length": "58sec",
+    "tanks": [
+      {
+        "boss_name": "Gehennas",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Clode",
+        "class": "1",
+        "avg_item_lvl": "62",
+        "dmg_done": "16143",
+        "dmg_taken": "15629",
+        "dmg_absorbed": "0",
+        "dps": "277",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949312,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/20 17:30",
+    "fight_length": "1min 41sec",
+    "tanks": [
+      {
+        "boss_name": "Magmadar",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Clode",
+        "class": "1",
+        "avg_item_lvl": "62",
+        "dmg_done": "24777",
+        "dmg_taken": "49828",
+        "dmg_absorbed": "2870",
+        "dps": "243",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949311,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/20 17:24",
+    "fight_length": "1min 8sec",
+    "tanks": [
+      {
+        "boss_name": "Lucifron",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Clode",
+        "class": "1",
+        "avg_item_lvl": "62",
+        "dmg_done": "20236",
+        "dmg_taken": "22563",
+        "dmg_absorbed": "0",
+        "dps": "293",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 949298,
     "boss_name": "Onyxia",
     "raid": "Onyxia's Lair",
