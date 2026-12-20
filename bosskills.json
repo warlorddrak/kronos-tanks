@@ -1,5 +1,29 @@
 [
   {
+    "id": 949298,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "Sixth Sunder",
+    "realm": "KronosV",
+    "time": "2026/12/19 23:25",
+    "fight_length": "1min 30sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Draka",
+        "class": "1",
+        "avg_item_lvl": "70",
+        "dmg_done": "40911",
+        "dmg_taken": "25184",
+        "dmg_absorbed": "2090",
+        "dps": "453",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 949296,
     "boss_name": "Ragnaros",
     "raid": "Molten Core",
