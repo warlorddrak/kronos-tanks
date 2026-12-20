@@ -1,5 +1,678 @@
 [
   {
+    "id": 949383,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:40",
+    "fight_length": "1min 24sec",
+    "tanks": [
+      {
+        "boss_name": "Golemagg the Incinerator",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Pottwall",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "24815",
+        "dmg_taken": "44702",
+        "dmg_absorbed": "0",
+        "dps": "293",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949381,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:35",
+    "fight_length": "59sec",
+    "tanks": [
+      {
+        "boss_name": "Sulfuron Harbinger",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Runekeeper",
+        "class": "2",
+        "avg_item_lvl": "67",
+        "dmg_done": "8601",
+        "dmg_taken": "26333",
+        "dmg_absorbed": "0",
+        "dps": "145",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949380,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:30",
+    "fight_length": "4min 8sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Drakie",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "48244",
+        "dmg_taken": "53576",
+        "dmg_absorbed": "0",
+        "dps": "193",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949379,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:27",
+    "fight_length": "24sec",
+    "tanks": [
+      {
+        "boss_name": "Shazzrah",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Pottwall",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "17928",
+        "dmg_taken": "10217",
+        "dmg_absorbed": "0",
+        "dps": "733",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949378,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:24",
+    "fight_length": "55sec",
+    "tanks": [
+      {
+        "boss_name": "Baron Geddon",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Pottwall",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "25225",
+        "dmg_taken": "28234",
+        "dmg_absorbed": "0",
+        "dps": "454",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949377,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:16",
+    "fight_length": "55sec",
+    "tanks": [
+      {
+        "boss_name": "Garr",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Runekeeper",
+        "class": "2",
+        "avg_item_lvl": "67",
+        "dmg_done": "21248",
+        "dmg_taken": "66608",
+        "dmg_absorbed": "1145",
+        "dps": "386",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949376,
+    "boss_name": "Flamegor",
+    "raid": "Blackwing Lair",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:13",
+    "fight_length": "1min 48sec",
+    "tanks": [
+      {
+        "boss_name": "Flamegor",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Shiet",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "29149",
+        "dmg_taken": "68599",
+        "dmg_absorbed": "0",
+        "dps": "268",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949374,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:11",
+    "fight_length": "1min 7sec",
+    "tanks": [
+      {
+        "boss_name": "Ragnaros",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Drakie",
+        "class": "1",
+        "avg_item_lvl": "63",
+        "dmg_done": "26872",
+        "dmg_taken": "44480",
+        "dmg_absorbed": "1136",
+        "dps": "396",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949373,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:09",
+    "fight_length": "31sec",
+    "tanks": [
+      {
+        "boss_name": "Gehennas",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Pottwall",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "17291",
+        "dmg_taken": "9883",
+        "dmg_absorbed": "1144",
+        "dps": "555",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949372,
+    "boss_name": "Ebonroc",
+    "raid": "Blackwing Lair",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:07",
+    "fight_length": "2min 43sec",
+    "tanks": [
+      {
+        "boss_name": "Ebonroc",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Moomooman",
+        "class": "11",
+        "avg_item_lvl": "57",
+        "dmg_done": "26487",
+        "dmg_taken": "60978",
+        "dmg_absorbed": "1129",
+        "dps": "162",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949371,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:05",
+    "fight_length": "1min 0sec",
+    "tanks": [
+      {
+        "boss_name": "Majordomo Executus",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Gigachad",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "16863",
+        "dmg_taken": "32428",
+        "dmg_absorbed": "0",
+        "dps": "279",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949370,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:03",
+    "fight_length": "1min 5sec",
+    "tanks": [
+      {
+        "boss_name": "Magmadar",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Pottwall",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "36673",
+        "dmg_taken": "34042",
+        "dmg_absorbed": "0",
+        "dps": "563",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949369,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:01",
+    "fight_length": "52sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949369"
+  },
+  {
+    "id": 949368,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:59",
+    "fight_length": "42sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949368"
+  },
+  {
+    "id": 949367,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:58",
+    "fight_length": "41sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949367"
+  },
+  {
+    "id": 949366,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:53",
+    "fight_length": "20sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949366"
+  },
+  {
+    "id": 949365,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:50",
+    "fight_length": "31sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949365"
+  },
+  {
+    "id": 949364,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:47",
+    "fight_length": "39sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949364"
+  },
+  {
+    "id": 949363,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:42",
+    "fight_length": "22sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949363"
+  },
+  {
+    "id": 949362,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:38",
+    "fight_length": "44sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949362"
+  },
+  {
+    "id": 949361,
+    "boss_name": "Firemaw",
+    "raid": "Blackwing Lair",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:37",
+    "fight_length": "5min 27sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949361"
+  },
+  {
+    "id": 949360,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:35",
+    "fight_length": "34sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949360"
+  },
+  {
+    "id": 949359,
+    "boss_name": "Nefarian",
+    "raid": "Blackwing Lair",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:32",
+    "fight_length": "5min 32sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949359"
+  },
+  {
+    "id": 949355,
+    "boss_name": "Nefarian",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:16",
+    "fight_length": "3min 41sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949355"
+  },
+  {
+    "id": 949353,
+    "boss_name": "Chromaggus",
+    "raid": "Blackwing Lair",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:09",
+    "fight_length": "4min 16sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949353"
+  },
+  {
+    "id": 949352,
+    "boss_name": "Chromaggus",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 20:04",
+    "fight_length": "3min 21sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949352"
+  },
+  {
+    "id": 949347,
+    "boss_name": "Flamegor",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 19:56",
+    "fight_length": "1min 12sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949347"
+  },
+  {
+    "id": 949346,
+    "boss_name": "Ebonroc",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 19:53",
+    "fight_length": "1min 27sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949346"
+  },
+  {
+    "id": 949343,
+    "boss_name": "Firemaw",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 19:40",
+    "fight_length": "3min 4sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949343"
+  },
+  {
+    "id": 949342,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 19:30",
+    "fight_length": "1min 19sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949342"
+  },
+  {
+    "id": 949341,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/12/20 19:29",
+    "fight_length": "2min 23sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949341"
+  },
+  {
+    "id": 949339,
+    "boss_name": "Flamegor",
+    "raid": "Blackwing Lair",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 19:25",
+    "fight_length": "1min 31sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949339"
+  },
+  {
+    "id": 949337,
+    "boss_name": "Ebonroc",
+    "raid": "Blackwing Lair",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 19:21",
+    "fight_length": "1min 39sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949337"
+  },
+  {
+    "id": 949336,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 19:16",
+    "fight_length": "44sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949336"
+  },
+  {
+    "id": 949335,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "The Carebear Union V",
+    "realm": "KronosV",
+    "time": "2026/12/20 19:14",
+    "fight_length": "30sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949335"
+  },
+  {
+    "id": 949334,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/20 19:09",
+    "fight_length": "5min 5sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949334"
+  },
+  {
+    "id": 949331,
+    "boss_name": "Firemaw",
+    "raid": "Blackwing Lair",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 19:05",
+    "fight_length": "2min 18sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949331"
+  },
+  {
+    "id": 949328,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/12/20 18:58",
+    "fight_length": "1min 20sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949328"
+  },
+  {
+    "id": 949327,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/20 18:51",
+    "fight_length": "3min 0sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949327"
+  },
+  {
+    "id": 949324,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 18:39",
+    "fight_length": "1min 40sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949324"
+  },
+  {
+    "id": 949323,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/20 18:36",
+    "fight_length": "1min 49sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949323"
+  },
+  {
+    "id": 949322,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "Dead by Dawn",
+    "realm": "KronosV",
+    "time": "2026/12/20 18:35",
+    "fight_length": "1min 18sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949322"
+  },
+  {
+    "id": 949321,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/20 18:28",
+    "fight_length": "1min 24sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949321"
+  },
+  {
+    "id": 949319,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 18:20",
+    "fight_length": "55sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949319"
+  },
+  {
+    "id": 949318,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 18:16",
+    "fight_length": "39sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949318"
+  },
+  {
+    "id": 949317,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/20 18:13",
+    "fight_length": "41sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949317"
+  },
+  {
+    "id": 949316,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/20 18:07",
+    "fight_length": "1min 9sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949316"
+  },
+  {
     "id": 949314,
     "boss_name": "Garr",
     "raid": "Molten Core",
