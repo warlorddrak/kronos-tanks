@@ -1,5 +1,39 @@
 [
   {
+    "id": 949399,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:57",
+    "fight_length": "2min 2sec",
+    "tanks": [
+      {
+        "boss_name": "Ragnaros",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Pottwall",
+        "class": "1",
+        "avg_item_lvl": "64",
+        "dmg_done": "41791",
+        "dmg_taken": "69381",
+        "dmg_absorbed": "0",
+        "dps": "340",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949384,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "Rage Quit",
+    "realm": "KronosV",
+    "time": "2026/12/20 21:48",
+    "fight_length": "1min 52sec",
+    "tanks": []
+  },
+  {
     "id": 949383,
     "boss_name": "Golemagg the Incinerator",
     "raid": "Molten Core",
