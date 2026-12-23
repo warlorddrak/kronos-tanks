@@ -1,5 +1,29 @@
 [
   {
+    "id": 949519,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "Endragon",
+    "realm": "KronosV",
+    "time": "2026/12/23 17:11",
+    "fight_length": "3min 30sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Wildchief",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "75708",
+        "dmg_taken": "67409",
+        "dmg_absorbed": "2283",
+        "dps": "359",
+        "deaths": 0
+      }
+    ]
+  },
+  {
     "id": 949507,
     "boss_name": "Onyxia",
     "raid": "Onyxia's Lair",
