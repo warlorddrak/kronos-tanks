@@ -1,5 +1,370 @@
 [
   {
+    "id": 949563,
+    "boss_name": "Onyxia",
+    "raid": "Onyxia's Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 03:52",
+    "fight_length": "1min 33sec",
+    "tanks": [
+      {
+        "boss_name": "Onyxia",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "26982",
+        "dmg_taken": "27488",
+        "dmg_absorbed": "1967",
+        "dps": "287",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949562,
+    "boss_name": "Ragnaros",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 03:39",
+    "fight_length": "1min 12sec",
+    "tanks": [
+      {
+        "boss_name": "Ragnaros",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "64",
+        "dmg_done": "38933",
+        "dmg_taken": "48939",
+        "dmg_absorbed": "0",
+        "dps": "535",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949561,
+    "boss_name": "Majordomo Executus",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 03:33",
+    "fight_length": "1min 9sec",
+    "tanks": [
+      {
+        "boss_name": "Majordomo Executus",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "31707",
+        "dmg_taken": "41405",
+        "dmg_absorbed": "0",
+        "dps": "459",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949560,
+    "boss_name": "Golemagg the Incinerator",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 03:27",
+    "fight_length": "55sec",
+    "tanks": [
+      {
+        "boss_name": "Golemagg the Incinerator",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Cobbman",
+        "class": "1",
+        "avg_item_lvl": "66",
+        "dmg_done": "17475",
+        "dmg_taken": "33260",
+        "dmg_absorbed": "0",
+        "dps": "312",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949559,
+    "boss_name": "Sulfuron Harbinger",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 03:24",
+    "fight_length": "45sec",
+    "tanks": [
+      {
+        "boss_name": "Sulfuron Harbinger",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "26041",
+        "dmg_taken": "28074",
+        "dmg_absorbed": "0",
+        "dps": "578",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949558,
+    "boss_name": "Shazzrah",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 03:18",
+    "fight_length": "15sec",
+    "tanks": [
+      {
+        "boss_name": "Shazzrah",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "10014",
+        "dmg_taken": "7623",
+        "dmg_absorbed": "0",
+        "dps": "629",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949557,
+    "boss_name": "Baron Geddon",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 03:15",
+    "fight_length": "33sec",
+    "tanks": [
+      {
+        "boss_name": "Baron Geddon",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "20370",
+        "dmg_taken": "17275",
+        "dmg_absorbed": "1121",
+        "dps": "608",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949556,
+    "boss_name": "Garr",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 03:10",
+    "fight_length": "38sec",
+    "tanks": [
+      {
+        "boss_name": "Garr",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "68",
+        "dmg_done": "26472",
+        "dmg_taken": "62607",
+        "dmg_absorbed": "0",
+        "dps": "689",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949555,
+    "boss_name": "Gehennas",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 03:04",
+    "fight_length": "25sec",
+    "tanks": [
+      {
+        "boss_name": "Gehennas",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "16830",
+        "dmg_taken": "10858",
+        "dmg_absorbed": "0",
+        "dps": "671",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949554,
+    "boss_name": "Magmadar",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 03:00",
+    "fight_length": "46sec",
+    "tanks": [
+      {
+        "boss_name": "Magmadar",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "67",
+        "dmg_done": "20653",
+        "dmg_taken": "16288",
+        "dmg_absorbed": "1149",
+        "dps": "445",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949553,
+    "boss_name": "Lucifron",
+    "raid": "Molten Core",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 02:56",
+    "fight_length": "28sec",
+    "tanks": [
+      {
+        "boss_name": "Lucifron",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "65",
+        "dmg_done": "19477",
+        "dmg_taken": "12301",
+        "dmg_absorbed": "0",
+        "dps": "693",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949552,
+    "boss_name": "Nefarian",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 02:45",
+    "fight_length": "3min 56sec",
+    "tanks": [
+      {
+        "boss_name": "Nefarian",
+        "guid": "",
+        "realm": "KronosV",
+        "name": "Opposed",
+        "class": "1",
+        "avg_item_lvl": "69",
+        "dmg_done": "44529",
+        "dmg_taken": "137139",
+        "dmg_absorbed": "5685",
+        "dps": "188",
+        "deaths": 0
+      }
+    ]
+  },
+  {
+    "id": 949551,
+    "boss_name": "Chromaggus",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 02:35",
+    "fight_length": "3min 28sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949551"
+  },
+  {
+    "id": 949549,
+    "boss_name": "Flamegor",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 02:25",
+    "fight_length": "1min 20sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949549"
+  },
+  {
+    "id": 949548,
+    "boss_name": "Ebonroc",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 02:23",
+    "fight_length": "1min 22sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949548"
+  },
+  {
+    "id": 949546,
+    "boss_name": "Firemaw",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 02:09",
+    "fight_length": "2min 40sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949546"
+  },
+  {
+    "id": 949545,
+    "boss_name": "Broodlord Lashlayer",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 02:01",
+    "fight_length": "1min 28sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949545"
+  },
+  {
+    "id": 949543,
+    "boss_name": "Vaelastrasz the Corrupt",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 01:45",
+    "fight_length": "38sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949543"
+  },
+  {
+    "id": 949541,
+    "boss_name": "Razorgore the Untamed",
+    "raid": "Blackwing Lair",
+    "guild": "NA Homeless",
+    "realm": "KronosV",
+    "time": "2026/12/24 01:42",
+    "fight_length": "33sec",
+    "tanks": [],
+    "error": "Cloudflare bot challenge blocked request to https://bosskills.twinstar-wow.com/KronosV/boss-kills/26_949541"
+  },
+  {
     "id": 949531,
     "boss_name": "Onyxia",
     "raid": "Onyxia's Lair",
