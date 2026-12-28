@@ -1,6 +1,8 @@
 import { existsSync, readFileSync, writeFileSync } from "fs";
 import {
     BOSS_KILLS_FILE,
+    DEFAULT_CONCURRENCY,
+    DEFAULT_REQUEST_DELAY_MS,
     fetchBosskillsList,
     formatFightLength,
     isIgnoredRaid,
@@ -16,10 +18,12 @@ export async function updateBosskills(options: {
     filePath?: string;
     maxInitialKills?: number;
     concurrency?: number;
+    delayMs?: number;
 } = {}): Promise<{ added: number; total: number }> {
     const filePath = options.filePath ?? BOSS_KILLS_FILE;
     const maxInitial = options.maxInitialKills ?? 50;
-    const concurrency = options.concurrency ?? 4;
+    const concurrency = options.concurrency ?? DEFAULT_CONCURRENCY;
+    const delayMs = options.delayMs ?? DEFAULT_REQUEST_DELAY_MS;
 
     let existingKills: StoredBosskill[] = [];
     let removedIgnoredCount = 0;
@@ -44,7 +48,7 @@ export async function updateBosskills(options: {
     console.log("Fetching latest bosskills catalog (pages 0-10)...");
     let latestList;
     try {
-        latestList = (await fetchBosskillsList()).filter((k) => !isIgnoredRaid(k.raid));
+        latestList = (await fetchBosskillsList({ concurrency, delayMs })).filter((k) => !isIgnoredRaid(k.raid));
     } catch (err: any) {
         console.error(`Warning: Could not fetch bosskills catalog: ${err?.message ?? err}`);
         console.log("Skipping update for this cycle; existing records remain untouched.");
@@ -87,12 +91,26 @@ export async function updateBosskills(options: {
 
     const newlyScraped = await scrapeBosskillsBatch(newKillsToScrape, {
         concurrency,
+        delayMs,
         onProgress: (completed, total, result) => {
-            console.log(
-                `[${completed}/${total}] Scraped #${result.id} (${result.boss_name} - ${result.guild || "No Guild"}): ${result.tanks.length} tank(s)`
-            );
+            if (result.error) {
+                console.warn(
+                    `[${completed}/${total}] Failed #${result.id} (${result.boss_name} - ${result.guild || "No Guild"}): ${result.error}`
+                );
+            } else {
+                console.log(
+                    `[${completed}/${total}] Scraped #${result.id} (${result.boss_name} - ${result.guild || "No Guild"}): ${result.tanks.length} tank(s)`
+                );
+            }
         },
     });
+
+    const failedScrapes = newlyScraped.filter((k) => k.error).length;
+    if (failedScrapes > 0) {
+        console.warn(
+            `Completed scraping with ${newlyScraped.length - failedScrapes}/${newlyScraped.length} succeeded (${failedScrapes} failed).`
+        );
+    }
 
     // Merge: newly scraped + existing, sorted descending by ID
     const mergedMap = new Map<number, StoredBosskill>();

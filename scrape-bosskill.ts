@@ -47,7 +47,44 @@ export const BASE_URL = "https://bosskills.twinstar-wow.com";
 export const DEFAULT_REALM = "KronosV";
 export const DEFAULT_REALM_ID = "26";
 export const DEFAULT_PAGES_TO_SCAN = 11; // page 0 to 10 inclusive
+export const DEFAULT_CONCURRENCY = 2;
+export const DEFAULT_REQUEST_DELAY_MS = 750;
 export const IGNORED_RAIDS = new Set(["blackrock spire"]);
+
+export function sleep(ms: number): Promise<void> {
+    if (ms <= 0) return Promise.resolve();
+    return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+/**
+ * Runs an async worker pool over items with staggered starts and an inter-request delay.
+ */
+async function runWithRateLimit<T>(
+    items: T[],
+    concurrency: number,
+    delayMs: number,
+    fn: (item: T, index: number) => Promise<void>
+): Promise<void> {
+    if (items.length === 0) return;
+    const workerCount = Math.max(1, Math.min(concurrency, items.length));
+    let currentIndex = 0;
+
+    async function worker(workerIndex: number) {
+        if (workerIndex > 0 && delayMs > 0) {
+            await sleep(Math.round((delayMs / workerCount) * workerIndex));
+        }
+        while (currentIndex < items.length) {
+            const idx = currentIndex++;
+            await fn(items[idx], idx);
+            if (currentIndex < items.length && delayMs > 0) {
+                await sleep(delayMs);
+            }
+        }
+    }
+
+    const workers = Array.from({ length: workerCount }, (_, i) => worker(i));
+    await Promise.all(workers);
+}
 
 const CLASS_NAME_TO_ID: Record<string, string> = {
     warrior: "1",
@@ -116,6 +153,7 @@ export async function fetchHtml(url: string, referrer = `${BASE_URL}/`): Promise
     } catch (_) {}
 
     // 2. Fallback to curl with browser headers (handles Cloudflare when fetch gets challenged)
+    await sleep(500);
     try {
         const proc = Bun.spawn([
             "curl",
@@ -129,12 +167,12 @@ export async function fetchHtml(url: string, referrer = `${BASE_URL}/`): Promise
             url,
         ]);
         html = await new Response(proc.stdout).text();
-        if (html && !html.includes("<title>Just a moment...</title>")) {
+        if (html && !html.includes("<title>Just a moment...</title>") && !html.includes("cf-mitigated")) {
             return html;
         }
     } catch (_) {}
 
-    if (html.includes("<title>Just a moment...</title>")) {
+    if (html.includes("<title>Just a moment...</title>") || html.includes("cf-mitigated")) {
         throw new Error(`Cloudflare bot challenge blocked request to ${url}`);
     }
     if (!html) {
@@ -338,12 +376,19 @@ export function parseBosskillsListPage(
  * Scans at least pages 0 to 10 (11 pages) by default and filters out ignored raids (e.g. Blackrock Spire).
  */
 export async function fetchBosskillsList(
-    options: { startPage?: number; endPage?: number; realm?: string; concurrency?: number } = {}
+    options: {
+        startPage?: number;
+        endPage?: number;
+        realm?: string;
+        concurrency?: number;
+        delayMs?: number;
+    } = {}
 ): Promise<BosskillListItem[]> {
     const startPage = options.startPage ?? 0;
     const endPage = options.endPage ?? (DEFAULT_PAGES_TO_SCAN - 1);
     const realm = options.realm ?? DEFAULT_REALM;
-    const concurrency = options.concurrency ?? 4;
+    const concurrency = options.concurrency ?? DEFAULT_CONCURRENCY;
+    const delayMs = options.delayMs ?? DEFAULT_REQUEST_DELAY_MS;
 
     const pages: number[] = [];
     for (let p = startPage; p <= endPage; p++) {
@@ -351,28 +396,33 @@ export async function fetchBosskillsList(
     }
 
     const pageResults = new Array<BosskillListItem[]>(pages.length);
-    let currentIndex = 0;
+    let succeededPages = 0;
+    let failedPages = 0;
 
-    async function worker() {
-        while (currentIndex < pages.length) {
-            const idx = currentIndex++;
-            const page = pages[idx];
-            const url = `${BASE_URL}/${realm}/boss-kills?page=${page}`;
-            const referrer = page === startPage
-                ? `${BASE_URL}/${realm}/boss-kills`
-                : `${BASE_URL}/${realm}/boss-kills?page=${page - 1}`;
+    await runWithRateLimit(pages, concurrency, delayMs, async (page, idx) => {
+        const url = `${BASE_URL}/${realm}/boss-kills?page=${page}`;
+        const referrer = page === startPage
+            ? `${BASE_URL}/${realm}/boss-kills`
+            : `${BASE_URL}/${realm}/boss-kills?page=${page - 1}`;
 
+        try {
             const html = await fetchHtml(url, referrer);
             const { items } = parseBosskillsListPage(html, realm);
             pageResults[idx] = items;
+            succeededPages++;
+        } catch (err: any) {
+            failedPages++;
+            pageResults[idx] = [];
+            console.warn(`Warning: Skipping catalog page ${page} (${url}): ${err?.message ?? err}`);
         }
-    }
+    });
 
-    const workers = Array.from(
-        { length: Math.min(concurrency, pages.length) },
-        () => worker()
-    );
-    await Promise.all(workers);
+    if (succeededPages === 0 && pages.length > 0) {
+        throw new Error(`All ${pages.length} catalog page(s) failed to fetch (e.g. blocked by Cloudflare).`);
+    }
+    if (failedPages > 0) {
+        console.warn(`Catalog fetch completed with ${succeededPages}/${pages.length} page(s) succeeded (${failedPages} skipped).`);
+    }
 
     const allItems: BosskillListItem[] = [];
     const seenIds = new Set<number>();
@@ -635,32 +685,24 @@ export async function scrapeBosskillsBatch(
     kills: BosskillListItem[],
     options: {
         concurrency?: number;
+        delayMs?: number;
         onProgress?: (completed: number, total: number, result: StoredBosskill) => void;
     } = {}
 ): Promise<StoredBosskill[]> {
-    const concurrency = options.concurrency ?? 4;
+    const concurrency = options.concurrency ?? DEFAULT_CONCURRENCY;
+    const delayMs = options.delayMs ?? DEFAULT_REQUEST_DELAY_MS;
     const results: StoredBosskill[] = new Array(kills.length);
-    let currentIndex = 0;
     let completed = 0;
 
-    async function worker() {
-        while (currentIndex < kills.length) {
-            const idx = currentIndex++;
-            const kill = kills[idx];
-            const result = await scrapeBosskillItem(kill);
-            results[idx] = result;
-            completed++;
-            if (options.onProgress) {
-                options.onProgress(completed, kills.length, result);
-            }
+    await runWithRateLimit(kills, concurrency, delayMs, async (kill, idx) => {
+        const result = await scrapeBosskillItem(kill);
+        results[idx] = result;
+        completed++;
+        if (options.onProgress) {
+            options.onProgress(completed, kills.length, result);
         }
-    }
+    });
 
-    const workers = Array.from(
-        { length: Math.min(concurrency, kills.length) },
-        () => worker()
-    );
-    await Promise.all(workers);
     return results;
 }
 
@@ -685,6 +727,7 @@ export async function scrapeBosskillsForDay(
     dateStr: string,
     options: {
         concurrency?: number;
+        delayMs?: number;
         onProgress?: (completed: number, total: number, result: StoredBosskill) => void;
     } = {}
 ): Promise<StoredBosskill[]> {
@@ -707,11 +750,18 @@ if (import.meta.main) {
             process.exit(0);
         }
 
-        console.error(`Scraping tanks for ${dayKills.length} bosskills (concurrency: 4)...`);
+        console.error(
+            `Scraping tanks for ${dayKills.length} bosskills (concurrency: ${DEFAULT_CONCURRENCY}, delay: ${DEFAULT_REQUEST_DELAY_MS}ms)...`
+        );
         const results = await scrapeBosskillsBatch(dayKills, {
-            concurrency: 4,
+            concurrency: DEFAULT_CONCURRENCY,
+            delayMs: DEFAULT_REQUEST_DELAY_MS,
             onProgress: (done, total, res) => {
-                console.error(`[${done}/${total}] Scraped #${res.id} (${res.boss_name} - ${res.guild || "No Guild"})`);
+                if (res.error) {
+                    console.warn(`[${done}/${total}] Failed #${res.id} (${res.boss_name} - ${res.guild || "No Guild"}): ${res.error}`);
+                } else {
+                    console.error(`[${done}/${total}] Scraped #${res.id} (${res.boss_name} - ${res.guild || "No Guild"})`);
+                }
             },
         });
         console.log(JSON.stringify(results, null, 2));
