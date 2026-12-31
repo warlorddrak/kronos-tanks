@@ -55,6 +55,91 @@
             padding: 2rem 1rem;
         }
 
+        /* Notice Warning Box */
+        .notice-banner {
+            background: rgba(185, 28, 28, 0.2);
+            border: 1px solid rgba(239, 68, 68, 0.55);
+            border-left: 4px solid #ef4444;
+            border-radius: 0.75rem;
+            padding: 1.15rem 1.4rem;
+            margin-bottom: 1.75rem;
+            color: #fee2e2;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .notice-banner h1,
+        .notice-banner h2,
+        .notice-banner h3,
+        .notice-banner h4 {
+            color: #fca5a5;
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .notice-banner h1:first-child,
+        .notice-banner h2:first-child,
+        .notice-banner h3:first-child,
+        .notice-banner h4:first-child {
+            margin-top: 0;
+        }
+
+        .notice-banner p {
+            margin-bottom: 0.75rem;
+        }
+
+        .notice-banner p:last-child {
+            margin-bottom: 0;
+        }
+
+        .notice-banner ul,
+        .notice-banner ol {
+            margin-left: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .notice-banner ul:last-child,
+        .notice-banner ol:last-child {
+            margin-bottom: 0;
+        }
+
+        .notice-banner li {
+            margin-bottom: 0.3rem;
+        }
+
+        .notice-banner strong {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .notice-banner code {
+            background: rgba(127, 29, 29, 0.5);
+            border: 1px solid rgba(239, 68, 68, 0.4);
+            padding: 0.15rem 0.4rem;
+            border-radius: 0.25rem;
+            font-size: 0.85rem;
+            color: #fee2e2;
+        }
+
+        .notice-banner a {
+            color: #fca5a5;
+            text-decoration: underline;
+        }
+
+        .notice-banner a:hover {
+            color: #ffffff;
+        }
+
+        .notice-banner blockquote {
+            border-left: 3px solid rgba(239, 68, 68, 0.6);
+            padding-left: 0.85rem;
+            margin: 0.75rem 0;
+            color: #fecaca;
+        }
+
         header {
             border-bottom: 1px solid var(--border);
             padding-bottom: 1.5rem;
@@ -613,6 +698,13 @@
 <body>
 
 <div class="container">
+    
+    <div class="notice-banner" role="alert">
+        <h2>Project is Paused</h2>
+<p>Due to a DDoS attack on TwinStar around 25-26th Dec. 2026, the bosskills page is now protected by a Cloudflare Bot Challenge killing any data scraping attempts.</p>
+<p>I've reached out to Kronos developers/admins to allowlist this service, but got no answer, yet. If you enjoy this ranking and want it to continue, please voice your opinion on Kronos Discord. Thank you!</p>
+    </div>
+    
     <header>
         <div class="header-top">
             <div class="brand-title">
@@ -9774,7 +9866,7 @@ Flamegor: #10 (1 pts - 268.0 DPS)">
     
 
     <footer>
-        <p>Kronos Tank Logs by <a href="https://www.vanillawar.com/" target="_blank">Warlord Drak</a> &bull; Data scraped from <a href="https://bosskills.twinstar-wow.com/KronosV/boss-kills" target="_blank">Twinhead</a> &bull; <a href="bosskills.json" target="_blank">View Raw JSON (bosskills.json)</a> &bull; Generated: 2026-12-31 02:52:56 UTC</p>
+        <p>Kronos Tank Logs by <a href="https://www.vanillawar.com/" target="_blank">Warlord Drak</a> &bull; Data scraped from <a href="https://bosskills.twinstar-wow.com/KronosV/boss-kills" target="_blank">Twinhead</a> &bull; <a href="bosskills.json" target="_blank">View Raw JSON (bosskills.json)</a> &bull; Generated: 2026-12-31 04:06:02 UTC</p>
     </footer>
 </div>
 

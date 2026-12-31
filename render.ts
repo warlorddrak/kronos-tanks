@@ -224,12 +224,12 @@ export function renderMarkdown(markdown: string): string {
     return htmlBlocks.join("\n");
 }
 
-export function loadFaqHtml(faqPath = "faq.md"): string {
-    let resolvedPath = faqPath;
+function loadMarkdownHtml(filePath: string, label: string): string {
+    let resolvedPath = filePath;
     if (!existsSync(resolvedPath)) {
         try {
             const scriptDir = new URL(".", import.meta.url).pathname;
-            const fallbackPath = `${scriptDir}/${faqPath}`.replace(/\/+/g, "/");
+            const fallbackPath = `${scriptDir}/${filePath}`.replace(/\/+/g, "/");
             if (existsSync(fallbackPath)) {
                 resolvedPath = fallbackPath;
             }
@@ -243,21 +243,33 @@ export function loadFaqHtml(faqPath = "faq.md"): string {
             const content = readFileSync(resolvedPath, "utf-8");
             return renderMarkdown(content);
         } catch (err) {
-            console.warn(`Warning: Could not read FAQ file at ${resolvedPath}:`, err);
+            console.warn(`Warning: Could not read ${label} file at ${resolvedPath}:`, err);
         }
     }
     return "";
 }
 
+export function loadFaqHtml(faqPath = "faq.md"): string {
+    return loadMarkdownHtml(faqPath, "FAQ");
+}
+
+export function loadNoticeHtml(noticePath = "notice.md"): string {
+    return loadMarkdownHtml(noticePath, "notice");
+}
+
 export function generateHtml(
     bosskills: StoredBosskill[],
-    options: { server?: string; faqFile?: string; faqHtml?: string } = {}
+    options: { server?: string; faqFile?: string; faqHtml?: string; noticeFile?: string; noticeHtml?: string } = {}
 ): string {
     const generatedAt = new Date().toISOString().replace("T", " ").replace(/\..+/, " UTC");
 
     const faqHtml = options.faqHtml !== undefined
         ? options.faqHtml
         : loadFaqHtml(options.faqFile ?? "faq.md");
+
+    const noticeHtml = options.noticeHtml !== undefined
+        ? options.noticeHtml
+        : loadNoticeHtml(options.noticeFile ?? "notice.md");
 
     const validBosskills = bosskills.filter((k) => !isIgnoredRaid(k.raid));
 
@@ -484,6 +496,91 @@ export function generateHtml(
             max-width: 1200px;
             margin: 0 auto;
             padding: 2rem 1rem;
+        }
+
+        /* Notice Warning Box */
+        .notice-banner {
+            background: rgba(185, 28, 28, 0.2);
+            border: 1px solid rgba(239, 68, 68, 0.55);
+            border-left: 4px solid #ef4444;
+            border-radius: 0.75rem;
+            padding: 1.15rem 1.4rem;
+            margin-bottom: 1.75rem;
+            color: #fee2e2;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .notice-banner h1,
+        .notice-banner h2,
+        .notice-banner h3,
+        .notice-banner h4 {
+            color: #fca5a5;
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .notice-banner h1:first-child,
+        .notice-banner h2:first-child,
+        .notice-banner h3:first-child,
+        .notice-banner h4:first-child {
+            margin-top: 0;
+        }
+
+        .notice-banner p {
+            margin-bottom: 0.75rem;
+        }
+
+        .notice-banner p:last-child {
+            margin-bottom: 0;
+        }
+
+        .notice-banner ul,
+        .notice-banner ol {
+            margin-left: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .notice-banner ul:last-child,
+        .notice-banner ol:last-child {
+            margin-bottom: 0;
+        }
+
+        .notice-banner li {
+            margin-bottom: 0.3rem;
+        }
+
+        .notice-banner strong {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .notice-banner code {
+            background: rgba(127, 29, 29, 0.5);
+            border: 1px solid rgba(239, 68, 68, 0.4);
+            padding: 0.15rem 0.4rem;
+            border-radius: 0.25rem;
+            font-size: 0.85rem;
+            color: #fee2e2;
+        }
+
+        .notice-banner a {
+            color: #fca5a5;
+            text-decoration: underline;
+        }
+
+        .notice-banner a:hover {
+            color: #ffffff;
+        }
+
+        .notice-banner blockquote {
+            border-left: 3px solid rgba(239, 68, 68, 0.6);
+            padding-left: 0.85rem;
+            margin: 0.75rem 0;
+            color: #fecaca;
         }
 
         header {
@@ -1044,6 +1141,11 @@ export function generateHtml(
 <body>
 
 <div class="container">
+    ${noticeHtml ? `
+    <div class="notice-banner" role="alert">
+        ${noticeHtml}
+    </div>
+    ` : ""}
     <header>
         <div class="header-top">
             <div class="brand-title">
@@ -1410,7 +1512,7 @@ export function generateHtml(
 export function render(
     bosskillsFile = BOSS_KILLS_FILE,
     outputFile = "index.html",
-    options: { server?: string; faqFile?: string; faqHtml?: string } = { server: "KronosV" }
+    options: { server?: string; faqFile?: string; faqHtml?: string; noticeFile?: string; noticeHtml?: string } = { server: "KronosV" }
 ): void {
     if (!existsSync(bosskillsFile)) {
         console.error(`Error: Data file ${bosskillsFile} not found.`);
@@ -1432,5 +1534,6 @@ if (import.meta.main) {
     const outFile = process.argv[3] ?? "index.html";
     const server = process.argv[4] ?? "KronosV";
     const faqFile = process.argv[5] ?? "faq.md";
-    render(jsonFile, outFile, { server, faqFile });
+    const noticeFile = process.argv[6] ?? "notice.md";
+    render(jsonFile, outFile, { server, faqFile, noticeFile });
 }
